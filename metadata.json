@@ -1,0 +1,6 @@
+{
+  "name": "PurpleByte",
+  "description": "A fast-paced midnight-purple endless runner game designed for computer science students and ARMY fans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
